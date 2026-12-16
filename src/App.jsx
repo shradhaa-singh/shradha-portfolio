@@ -271,7 +271,7 @@ export default function App() {
           </div>
 
           <div className="hero-photo-frame">
-            <img className="hero-photo" src={publicAsset("shradha-portfoliophoto.jpeg")} alt="Shradha Singh" />
+            <img className="hero-photo" src={publicAsset("photo.jpeg")} alt="Shradha Singh" />
           </div>
         </section>
 
