@@ -1,16 +1,57 @@
-# React + Vite
+# Shradha Singh — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio built with React and Vite. It brings together my projects, technical skills, education, internships, certificates, coding profiles, and resume.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive portfolio with sections for projects, skills, education, and experience
+- Interactive particle constellation background and scroll animations
+- Links to project repositories, coding profiles, certificates, and resume
+- Respects the device's reduced-motion preference
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- HTML and CSS
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies and start the development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints the local URL in the terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the site for production |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Check the code with ESLint |
+
+## Project structure
+
+```text
+public/
+  certificates/  Internship certificates
+  photo.jpeg     Portfolio photo
+  certificates/resume.pdf
+src/
+  assets/        Images and bundled assets
+  App.jsx        Portfolio content and components
+  App.css        Portfolio styles
+  index.css      Global styles
+```
+
+## Contact
+
+Email: [shradhasingh72558@gmail.com](mailto:shradhasingh72558@gmail.com)
+
+GitHub: [@shradhaa-singh](https://github.com/shradhaa-singh)
