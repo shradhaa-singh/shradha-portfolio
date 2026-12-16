@@ -1,11 +1,15 @@
 import react from '@vitejs/plugin-react'
+import process from 'node:process'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1]
+const isUserSite = repositoryName?.endsWith('.github.io')
+
 export default defineConfig({
-  // The site is published from the `myPortfolio2.0` project repository.
-  // GitHub Pages needs this path prefix for assets; local development uses `/`.
-  base: process.env.GITHUB_ACTIONS ? '/myPortfolio2.0/' : '/',
+  base:
+    process.env.GITHUB_ACTIONS === 'true' && repositoryName && !isUserSite
+      ? `/${repositoryName}/`
+      : '/',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
