@@ -90,7 +90,8 @@ const EDUCATION = [
   }
 ];
 
-const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`;
+const publicAsset = (path) =>
+  `${import.meta.env.BASE_URL.replace(/\/?$/, "/")}${path.replace(/^\/+/, "")}`;
 
 function Constellation() {
   const canvasRef = useRef(null);
@@ -270,7 +271,7 @@ export default function App() {
           </div>
 
           <div className="hero-photo-frame">
-            <img className="hero-photo" src={publicAsset("photo.jpeg")} alt="Shradha Singh" />
+            <img className="hero-photo" src={publicAsset("shradha-portfoliophoto.jpeg")} alt="Shradha Singh" />
           </div>
         </section>
 

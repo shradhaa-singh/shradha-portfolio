@@ -27,6 +27,8 @@ npm run dev
 
 Vite prints the local URL in the terminal.
 
+// npm run deploy (for future deployment and running) 
+
 ## Available scripts
 
 | Command | Description |
