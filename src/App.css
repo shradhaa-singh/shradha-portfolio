@@ -234,6 +234,10 @@ section {
   color: var(--accent-mint);
 }
 
+.hero-title-ending {
+  white-space: nowrap;
+}
+
 .cursor {
   display: inline-block;
   width: 3px;

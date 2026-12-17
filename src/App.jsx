@@ -251,8 +251,10 @@ export default function App() {
         <section id="home" className="hero">
           <div>
             <h1 className="hero-title">
-              hi, <span className="highlight">Shradha</span> here.
-              <span className="cursor" aria-hidden="true" />
+              hi, <span className="highlight">Shradha</span>{" "}
+              <span className="hero-title-ending">
+                here.<span className="cursor" aria-hidden="true" />
+              </span>
             </h1>
             <p className="hero-subtitle">I build things with code and curiosity.</p>
             <p className="hero-bio">
