@@ -235,11 +235,14 @@ section {
 }
 
 .hero-title-ending {
+  display: inline-flex;
+  align-items: baseline;
   white-space: nowrap;
 }
 
 .cursor {
   display: inline-block;
+  flex: 0 0 3px;
   width: 3px;
   height: 0.9em;
   background-color: var(--accent-mint);
