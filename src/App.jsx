@@ -63,7 +63,7 @@ const SKILL_GROUPS = [
 
 const CODING_PROFILES = [
   { platform: "GitHub", handle: "@shradhaa-singh", url: "https://github.com/shradhaa-singh", note: "Projects & open source" },
-  { platform: "LeetCode", handle: "@shradhaa_singh", url: "https://leetcode.com/shradhasingh_12", note: "Problem solving" },
+  { platform: "LeetCode", handle: "@shradhasingh_12", url: "https://leetcode.com/shradhasingh_12", note: "Problem solving" },
   { platform: "Codeforces", handle: "@shradhaa_singh", url: "https://codeforces.com/profile/shradhaa_singh", note: "Competitive programming" },
   { platform: "GeeksforGeeks", handle: "@shradhasingh_12", url: "https://www.geeksforgeeks.org/profile/shradhasingh_12", note: "Problem solving" },
   { platform: "HackerRank", handle: "@shradhaa_singh", url: "https://hackerrank.com/profile/shradhaa_singh", note: "Learning programming" }
