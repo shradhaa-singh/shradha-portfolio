@@ -49,7 +49,13 @@ const PROJECTS = [
       "Built a modular desktop Library Management System in Python using Tkinter and SQLite to streamline book inventory, member records, and circulation workflows. Engineered automated stock tracking, overdue fine calculations, transaction filtering, and multi-criteria reporting backed by relational database validation rules.",
     tags: ["Python","tkinter","sqlite","gui"],
     github: "https://github.com/shradhaa-singh/LibraryManagementSystem",
-  }
+  },
+  {
+    title: "KrishiRakshak AI",
+    description: "Built a full-stack AI-powered farming assistant web application in Python and Flask using the Google Gemini API and OpenWeatherMap to deliver crop disease diagnosis, agricultural guidance, and live weather forecasting. Engineered image-based pest and deficiency detection, context-aware chat and hands-free voice interfaces, and resilient demo fallback modes within a responsive, mobile-first UI.",
+    tags: ["Python", "Flask", "Gemini API", "JavaScript", "OpenWeatherMap"],
+    demo: "https://krishirakshhakai.onrender.com/",
+  },
 ];
 
 const SKILL_GROUPS = [
@@ -371,16 +377,18 @@ export default function App() {
             <div className="section-line" />
           </div>
 
-          <div className="projects-grid">
+          <div className="projects-grid" role="region" aria-label="Software projects" tabIndex={0}>
             {PROJECTS.map((project) => (
               <article key={project.title} className="project-card">
                 <div>
                   <div className="project-top">
                     <span>📁</span>
                     <div className="project-links">
-                      <a href={project.github} target="_blank" rel="noreferrer">
-                        GitHub
-                      </a>
+                      {project.github && (
+                        <a href={project.github} target="_blank" rel="noreferrer">
+                          GitHub
+                        </a>
+                      )}
                       {project.demo && (
                         <a href={project.demo} target="_blank" rel="noreferrer">
                           Live ↗
